@@ -7,6 +7,7 @@ function sumarContador() {
     boton.addEventListener('click', function () {
         contador++;
         cambio.textContent = contador;
+        cambiarColor();
     })
 }
 
@@ -14,14 +15,15 @@ function restarContador() {
     boton1.addEventListener('click', function () {
         contador--;
         cambio.textContent = contador;
+        cambiarColor();
     })
 }
 
 function cambiarColor(){
     if(contador <= 10){
-        cambio.style.color = "blue";
-    } else {
         cambio.style.color = "white";
+    } else {
+        cambio.style.color = "red";
     }
 }
 sumarContador();
